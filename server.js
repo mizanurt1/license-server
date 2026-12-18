@@ -5,6 +5,7 @@
 const express = require("express");
 const { Pool } = require("pg");
 
+
 // এই মোবাইল অ্যাপের একমাত্র লাইসেন্স কী (license_keys টেবিলে আগে থেকেই আছে)
 const PRODUCT_KEY = "6641-719F-5C80-B0D0-C383";
 const FIRST_DAYS = 7;   // প্রথমবার সক্রিয় করলে কতদিন চলবে। এরপর মেয়াদ বাড়াতে licenses টেবিলে শুধু expiry_date বদলান।
