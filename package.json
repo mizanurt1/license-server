@@ -1,6 +1,6 @@
 {
-  "name": "mizan-mobile-license",
-  "version": "1.0.0",
+  "name": "mizan-license-api",
+  "version": "2.0.0",
   "private": true,
   "main": "server.js",
   "scripts": { "start": "node server.js" },
